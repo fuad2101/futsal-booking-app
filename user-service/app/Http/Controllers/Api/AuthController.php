@@ -51,5 +51,8 @@ class AuthController extends Controller
 
     }
 
-    publi
+    public function me(Request $request)
+    {
+        return response()->json($request->user());
+    }
 }
