@@ -13,7 +13,7 @@ return new class extends Migration
     {
         Schema::create('bookings', function (Blueprint $table) {
             $table->id();
-            $table->foreign('field_id')->references('id')->on('field')->onDelete('cascade');
+            $table->foreignId('field_id')->constrained()->onDelete('cascade');
             $table->unsignedBigInteger('user_id');
             $table->dateTime('booking_time');
             $table->string('status')->default('pending');

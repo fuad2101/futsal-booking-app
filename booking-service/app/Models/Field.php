@@ -12,4 +12,9 @@ class Field extends Model
         'name',
         'price',
     ];
+
+    public function bookings()
+    {
+        return $this->hasMany(Booking::class);
+    }
 }
